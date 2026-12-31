@@ -2,10 +2,11 @@
 <html lang="zh-Hans">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rackets+ · 轻松记分， 专注比赛。</title>
+<title>Rackets+ · 五种运动， 一个记分牌。</title>
 <link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
 <script defer src="../store.js"></script>
+<script defer src="../gallery.js"></script>
 <nav>
 <a class="brand" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Rackets+</a>
 <a href="support.html">支持</a> <a href="privacy.html">隐私</a>
@@ -18,81 +19,65 @@
 </details>
 </nav>
 <main>
-<section>
-  <div class="card">
-    <h1>轻松记分，<br>专注比赛。</h1>
-    <p>用 iPhone 或 Apple Watch 为网球、匹克球、乒乓球、羽毛球和壁球比赛记分。免费、无需注册，离线也能用。点按赢得回合的一方即可加分，点错了可以撤销。</p>
+<header>
+  <div class="intro">
+    <h1>五种运动，<br>一个记分牌。</h1>
+    <p>在 iPhone 或 Apple Watch 上轻点记分。即使离线也能撤销上一分。免费使用，无需注册。</p>
     <a class="store" aria-disabled="true">即将登陆 App Store</a>
   </div>
   <div class="devices">
     <a class="phone" href="../screens/score.webp"><img width="900" height="1957" fetchpriority="high" src="../screens/score.webp" alt="iPhone 上的网球比分为 30–15"></a>
     <a class="watch" href="../screens/watch.webp"><img width="416" height="496" src="../screens/watch.webp" alt="用 Apple Watch 记分"></a>
   </div>
-</section>
+</header>
+<ul class="sports">
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>网球</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>匹克球</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>乒乓球</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>羽毛球</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>壁球</li>
+</ul>
 <section>
-  <div class="card">
-    <h2>从首页开始</h2>
-    <p>创建新比赛，或继续上次未完成的比赛。</p>
+  <div class="controls">
+    <h2 id="tour">浏览应用界面</h2>
+    <button hidden aria-label="上一张">←</button>
+    <button hidden aria-label="下一张">→</button>
   </div>
-  <a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · 从首页开始"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>设置比赛</h2>
-    <p>选择运动项目、单打或双打，并指定离线时用哪台设备记分。</p>
+  <div class="gallery" tabindex="0" role="region" aria-labelledby="tour">
+  <figure>
+    <a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · 从首页开始"></a>
+    <figcaption><h3><span>01</span>从首页开始</h3><p>创建新比赛，或继续上次未完成的比赛。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 设置比赛"></a>
+    <figcaption><h3><span>02</span>设置比赛</h3><p>选择运动项目、单打或双打，并指定离线时用哪台设备记分。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 随时调整"></a>
+    <figcaption><h3><span>03</span>随时调整</h3><p>打开比赛选项，修改比赛信息或提前结束比赛。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 为球员添上姓名"></a>
+    <figcaption><h3><span>04</span>为球员添上姓名</h3><p>比赛中也能修改比赛标题和球员姓名。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 查看赛果"></a>
+    <figcaption><h3><span>05</span>查看赛果</h3><p>离场前确认获胜方和最终比分。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 查找过往比赛"></a>
+    <figcaption><h3><span>06</span>查找过往比赛</h3><p>浏览保存在自己设备上的比赛记录。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 回顾比分"></a>
+    <figcaption><h3><span>07</span>回顾比分</h3><p>打开已结束的比赛查看比分，也可以撤销最后一回合，继续比赛。</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 按喜好设置"></a>
+    <figcaption><h3><span>08</span>按喜好设置</h3><p>选择外观，查看同步状态。离线比赛后，同时打开两台设备上的应用即可同步。</p></figcaption>
+  </figure>
   </div>
-  <a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 设置比赛"></a>
 </section>
-<section>
-  <div class="card">
-    <h2>随时调整</h2>
-    <p>打开比赛选项，修改比赛信息或提前结束比赛。</p>
-  </div>
-  <a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 随时调整"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>为球员添上姓名</h2>
-    <p>比赛中也能修改比赛标题和球员姓名。</p>
-  </div>
-  <a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 为球员添上姓名"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>查看赛果</h2>
-    <p>离场前确认获胜方和最终比分。</p>
-  </div>
-  <a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 查看赛果"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>查找过往比赛</h2>
-    <p>浏览保存在自己设备上的比赛记录。</p>
-  </div>
-  <a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 查找过往比赛"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>回顾比分</h2>
-    <p>打开已结束的比赛查看比分，也可以撤销最后一回合，继续比赛。</p>
-  </div>
-  <a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 回顾比分"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>按喜好设置</h2>
-    <p>选择外观，查看同步状态。离线比赛后，同时打开两台设备上的应用即可同步。</p>
-  </div>
-  <a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 按喜好设置"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>支持开发者</h2>
-    <p>你可以通过 App Store 自愿打赏。记分始终免费。</p>
-  </div>
-  <a class="phone" href="../screens/tips.webp"><img width="900" height="1957" loading="lazy" src="../screens/tips.webp" alt="Rackets+ · 支持开发者"></a>
-</section>
-
 </main>
 <footer><span>Rackets+</span><a href="support.html">支持</a> <a href="privacy.html">隐私</a></footer>
 </html>

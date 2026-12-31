@@ -2,10 +2,11 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rackets+ · Keep score. Stay in play.</title>
+<title>Rackets+ · Five sports. One scoreboard.</title>
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <script defer src="store.js"></script>
+<script defer src="gallery.js"></script>
 <nav>
 <a class="brand" href="index.html"><img src="icon.png" alt="" width="40" height="40">Rackets+</a>
 <a href="support.html">Support</a> <a href="privacy.html">Privacy</a>
@@ -18,81 +19,65 @@
 </details>
 </nav>
 <main>
-<section>
-  <div class="card">
-    <h1>Keep score.<br>Stay in play.</h1>
-    <p>Score tennis, pickleball, table tennis, badminton and squash on your iPhone or Apple Watch. Play offline, free, without an account. Tap the side that won the rally. Use Undo to correct a point.</p>
+<header>
+  <div class="intro">
+    <h1>Five sports.<br>One scoreboard.</h1>
+    <p>Tap to score on iPhone or Apple Watch. Undo the last point, even offline. Free to use, no account needed.</p>
     <a class="store" aria-disabled="true">Coming soon to the App Store</a>
   </div>
   <div class="devices">
     <a class="phone" href="screens/score.webp"><img width="900" height="1957" fetchpriority="high" src="screens/score.webp" alt="Tennis at 30–15 on iPhone"></a>
     <a class="watch" href="screens/watch.webp"><img width="416" height="496" src="screens/watch.webp" alt="Score on Apple Watch"></a>
   </div>
-</section>
+</header>
+<ul class="sports">
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>Tennis</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>Pickleball</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>Table tennis</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>Badminton</li>
+  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>Squash</li>
+</ul>
 <section>
-  <div class="card">
-    <h2>Ready for a match?</h2>
-    <p>Start a new match or pick up where you left off.</p>
+  <div class="controls">
+    <h2 id="tour">Explore the app</h2>
+    <button hidden aria-label="Previous screen">←</button>
+    <button hidden aria-label="Next screen">→</button>
   </div>
-  <a class="phone" href="screens/home.webp"><img width="900" height="1957" loading="lazy" src="screens/home.webp" alt="Rackets+ · Ready for a match?"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Set up your match</h2>
-    <p>Pick a sport, choose singles or doubles and decide which device keeps score offline.</p>
+  <div class="gallery" tabindex="0" role="region" aria-labelledby="tour">
+  <figure>
+    <a class="phone" href="screens/home.webp"><img width="900" height="1957" loading="lazy" src="screens/home.webp" alt="Rackets+ · Ready for a match?"></a>
+    <figcaption><h3><span>01</span>Ready for a match?</h3><p>Start a new match or pick up where you left off.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/setup.webp"><img width="900" height="1957" loading="lazy" src="screens/setup.webp" alt="Rackets+ · Set up your match"></a>
+    <figcaption><h3><span>02</span>Set up your match</h3><p>Pick a sport, choose singles or doubles and decide which device keeps score offline.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/options.webp"><img width="900" height="1957" loading="lazy" src="screens/options.webp" alt="Rackets+ · Change plans mid-match"></a>
+    <figcaption><h3><span>03</span>Change plans mid-match</h3><p>Open match options to edit the details or end play early.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/edit.webp"><img width="900" height="1957" loading="lazy" src="screens/edit.webp" alt="Rackets+ · Put names to the score"></a>
+    <figcaption><h3><span>04</span>Put names to the score</h3><p>Update the match title and player names as you play.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/result.webp"><img width="900" height="1957" loading="lazy" src="screens/result.webp" alt="Rackets+ · See the final score"></a>
+    <figcaption><h3><span>05</span>See the final score</h3><p>Check the winner and the score before leaving the court.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/history.webp"><img width="900" height="1957" loading="lazy" src="screens/history.webp" alt="Rackets+ · Find past matches"></a>
+    <figcaption><h3><span>06</span>Find past matches</h3><p>Browse your match history. Your results stay on your devices.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/detail.webp"><img width="900" height="1957" loading="lazy" src="screens/detail.webp" alt="Rackets+ · Revisit the result"></a>
+    <figcaption><h3><span>07</span>Revisit the result</h3><p>Open a finished match to review the score or undo the last rally and keep playing.</p></figcaption>
+  </figure>
+  <figure>
+    <a class="phone" href="screens/settings.webp"><img width="900" height="1957" loading="lazy" src="screens/settings.webp" alt="Rackets+ · Make it yours"></a>
+    <figcaption><h3><span>08</span>Make it yours</h3><p>Choose an appearance and check sync status. Open both apps to sync after playing offline.</p></figcaption>
+  </figure>
   </div>
-  <a class="phone" href="screens/setup.webp"><img width="900" height="1957" loading="lazy" src="screens/setup.webp" alt="Rackets+ · Set up your match"></a>
 </section>
-<section>
-  <div class="card">
-    <h2>Change plans mid-match</h2>
-    <p>Open match options to edit the details or end play early.</p>
-  </div>
-  <a class="phone" href="screens/options.webp"><img width="900" height="1957" loading="lazy" src="screens/options.webp" alt="Rackets+ · Change plans mid-match"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Put names to the score</h2>
-    <p>Update the match title and player names as you play.</p>
-  </div>
-  <a class="phone" href="screens/edit.webp"><img width="900" height="1957" loading="lazy" src="screens/edit.webp" alt="Rackets+ · Put names to the score"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>See the final score</h2>
-    <p>Check the winner and the score before leaving the court.</p>
-  </div>
-  <a class="phone" href="screens/result.webp"><img width="900" height="1957" loading="lazy" src="screens/result.webp" alt="Rackets+ · See the final score"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Find past matches</h2>
-    <p>Browse your match history. Your results stay on your devices.</p>
-  </div>
-  <a class="phone" href="screens/history.webp"><img width="900" height="1957" loading="lazy" src="screens/history.webp" alt="Rackets+ · Find past matches"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Revisit the result</h2>
-    <p>Open a finished match to review the score or undo the last rally and keep playing.</p>
-  </div>
-  <a class="phone" href="screens/detail.webp"><img width="900" height="1957" loading="lazy" src="screens/detail.webp" alt="Rackets+ · Revisit the result"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Make it yours</h2>
-    <p>Choose an appearance and check sync status. Open both apps to sync after playing offline.</p>
-  </div>
-  <a class="phone" href="screens/settings.webp"><img width="900" height="1957" loading="lazy" src="screens/settings.webp" alt="Rackets+ · Make it yours"></a>
-</section>
-<section>
-  <div class="card">
-    <h2>Support the developer</h2>
-    <p>Leave an optional tip through the App Store. Scoring stays free.</p>
-  </div>
-  <a class="phone" href="screens/tips.webp"><img width="900" height="1957" loading="lazy" src="screens/tips.webp" alt="Rackets+ · Support the developer"></a>
-</section>
-
 </main>
 <footer><span>Rackets+</span><a href="support.html">Support</a> <a href="privacy.html">Privacy</a></footer>
 </html>

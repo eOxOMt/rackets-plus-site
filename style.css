@@ -1,86 +1,97 @@
-* { box-sizing: border-box }
-body {
-  margin: auto;
-  width: min(91%, 1080px);
-  color: #202434;
-  font: 1.13rem/1.6 system-ui, sans-serif;
-  background-color: #f7f8ed;
-  background-image: linear-gradient(#52754c17 1px, transparent 1px),
-                    linear-gradient(90deg, #52754c17 1px, transparent 1px);
-  background-size: 56px 56px;
+:root {
+  --ink: #252726;
+  --mint: #def7ce;
+  --lime: #cdfe67;
+  --lavender: #c0b6ff;
+  --canvas: #f7f7f7;
+  --gutter: max(5vw, (100vw - 1200px) / 2);
 }
-nav, footer, .brand { display: flex; align-items: center; gap: clamp(12px, 3vw, 32px) }
-nav, footer { padding: 24px 0; font-size: 1rem; font-weight: 650; flex-wrap: wrap }
-.brand { margin-right: auto; gap: 10px; font-size: 1.35rem; letter-spacing: -.05em }
-.brand img { border-radius: 24% }
+* { box-sizing: border-box }
+body { margin: 0; font: 1.1rem/1.55 system-ui, sans-serif; background: var(--canvas); color: var(--ink) }
 a { color: inherit; text-underline-offset: 4px }
+nav, footer, .brand, .controls { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
+nav, footer { padding: 19px var(--gutter); font-size: 1rem; font-weight: 650; flex-wrap: wrap }
+nav { background: var(--mint) }
+.brand { margin-right: auto; gap: 10px; font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em }
+.brand img { border-radius: 23% }
 nav a, footer a { text-decoration: none }
 a[href]:hover { text-decoration: underline }
-details { position: relative; z-index: 2 }
-summary { cursor: pointer; padding: 7px 14px; background: white; border-radius: 24px }
-details div { position: absolute; right: 0; top: 110%; background: white; border-radius: 18px; padding: 8px; box-shadow: 0 12px 42px #20243424 }
+details { position: relative; z-index: 3 }
+summary { cursor: pointer; padding: 6px 12px; border: 1px solid; border-radius: 6px }
+details div { position: absolute; right: 0; top: 110%; background: white; padding: 8px; box-shadow: 0 8px 28px #25272622 }
 details a { display: block; padding: 8px 16px; white-space: nowrap }
-section {
-  display: flex;
-  justify-content: space-around;
+details a:hover { background: var(--mint) }
+header {
+  display: grid;
+  grid-template-columns: 57% 43%;
   align-items: center;
-  gap: 5%;
-  padding: 52px 0;
-}
-section:nth-child(even) { flex-direction: row-reverse }
-.card, article {
-  background: #ffffffed;
-  border-radius: 32px;
-  padding: clamp(24px, 4vw, 52px);
-  box-shadow: 0 16px 48px #354a2912;
-}
-.card { width: 53% }
-h1, h2 { line-height: 1.08; letter-spacing: -.05em; margin: 0 0 20px; text-wrap: balance }
-h1 { font-size: clamp(2.4rem, 5.1vw, 4rem); font-weight: 850 }
-h2 { font-size: clamp(2rem, 4vw, 3rem) }
-p { margin: 0; color: #505565 }
-.store {
-  display: inline-block;
-  margin-top: 26px;
-  border-radius: 32px;
-  background: #202434;
-  color: white;
-  padding: 14px 22px;
-  font-size: 1rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-.store::before { content: ""; display: inline-block; width: 10px; height: 10px; background: #cafa50; border-radius: 50%; margin-right: 10px }
-.phone, .watch {
-  display: block;
-  width: min(30%, 294px);
-  box-shadow: 0 24px 44px #20243430, 0 0 0 2px #51535e;
-  border-radius: 17% / 8%;
-  border: 8px solid #101113;
+  padding: 30px var(--gutter) 54px;
+  background: var(--mint);
   overflow: hidden;
-  background: black;
 }
+.intro { position: relative; z-index: 1 }
+h1, h2, h3 { margin: 0; line-height: 1.04; letter-spacing: -.055em }
+h1 { font-size: clamp(3rem, 6.45vw, 5.45rem); font-weight: 900; font-style: italic; line-height: .99 }
+:lang(ja) h1, :lang(zh) h1 { font-size: clamp(2rem, 5.5vw, 4.6rem); font-style: normal; line-height: 1.17 }
+.intro p { max-width: min(90%, 460px); font-size: clamp(1rem, 1.6vw, 1.25rem); margin: 25px 0 }
+.store { display: inline-block; background: var(--ink); color: var(--lime); padding: 15px 22px; border-radius: 6px; font-size: 1rem; font-weight: 750; text-decoration: none }
+.devices { position: relative; isolation: isolate; width: min(100%, 390px); margin: auto }
+.devices::before, .devices::after { content: ""; position: absolute; z-index: -1; transform: skew(-18deg); border: 3px solid white }
+.devices::before { inset: 5% -90% 5% 2%; background: linear-gradient(white,white) 0 50% / 100% 3px no-repeat, var(--lavender) }
+.devices::after { inset: 15% -90% 15% 24%; border-right: none }
+.phone, .watch { display: block; background: var(--ink); overflow: hidden; border: 6px solid var(--ink); border-radius: 16% / 7.4%; box-shadow: 0 15px 22px #25272621 }
 .phone img, .watch img { display: block; width: 100%; height: auto }
-.devices { position: relative; width: min(42%, 446px) }
-.devices .phone { width: 66%; margin-left: auto }
-.watch { position: absolute; width: 36%; bottom: 2%; left: 0; border-radius: 28%; border-width: 6px; box-shadow: 0 0 0 4px #99989b, 0 18px 32px #20243440 }
-article { max-width: 760px; margin: 2rem auto 5rem; overflow-wrap: anywhere }
-article h2 { font-size: 1.48rem; margin-top: 1.6em; letter-spacing: -.025em }
-article p { margin-bottom: 1em }
-footer { border-top: 1px solid #ccd1c5 }
-footer span { margin-right: auto }
+.devices .phone { width: 62%; margin-left: auto }
+.watch { position: absolute; width: 37%; left: 0; bottom: 5%; border-radius: 28%; outline: 3px solid #777 }
+.sports { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 22px; margin: 0; padding: 28px var(--gutter); background: var(--ink); color: white; list-style: none }
+.sports li { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: -.02em }
+.sports svg { width: 40px; stroke: var(--lime); stroke-width: 2.5; fill: none; stroke-linejoin: round; stroke-linecap: round }
+.controls { padding: 64px var(--gutter) 30px; gap: 10px }
+h2 { margin-right: auto; font-size: clamp(2rem, 4vw, 3.5rem); font-weight: 850 }
+button { border: 0; width: 46px; height: 46px; border-radius: 50%; background: var(--ink); color: white; cursor: pointer; font-size: 24px; flex-shrink: 0 }
+button:hover:enabled { color: var(--ink); background: var(--lime) }
+button:disabled { opacity: .3; cursor: default }
+.gallery { display: flex; gap: 32px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px var(--gutter) 40px; scroll-padding-inline: var(--gutter) }
+@media (prefers-reduced-motion: no-preference) { .gallery { scroll-behavior: smooth } }
+figure { flex: 0 0 clamp(245px, 23vw, 310px); margin: 0; scroll-snap-align: start }
+figure .phone { width: 80%; margin: auto }
+figcaption { margin-top: 30px; border-top: 2px solid; padding-top: 16px }
+h3 { font-size: 1.24rem; line-height: 1.25; letter-spacing: -.03em }
+h3 span { background: var(--lavender); padding: 3px 6px; margin-right: 8px; font: bold 14px monospace }
+figcaption p { font-size: 1rem; margin: 10px 0 }
+article { max-width: min(90%, 740px); margin: 4rem auto; overflow-wrap: anywhere }
+article h1 { font-size: clamp(2.75rem, 6vw, 4.5rem) }
+article h2 { font-size: 1.5rem; margin-top: 1.8em; letter-spacing: -.03em }
+footer { background: var(--lavender); margin-top: 40px }
+footer span { margin-right: auto; font-weight: 850 }
+@media (max-width: 950px) {
+  .sports { justify-content: center }
+  .sports li { gap: 6px; font-size: 1rem }
+  .sports svg { width: 30px }
+}
 @media (max-width: 740px) {
   nav, footer { font-size: .9rem }
-  nav > a:not(.brand) { order: 1 }
-  .brand { font-size: 1.12rem }
-  section, section:nth-child(even) { flex-direction: column; gap: 32px; padding: 22px 0 48px }
-  .card { width: 100% }
-  .phone { width: min(78%, 278px) }
-  .devices { width: min(98%, 400px) }
-  body { font-size: 1.03rem }
+  .brand { font-size: 1.15rem; gap: 6px }
+  .brand img { width: 32px; height: 32px }
+  header { display: block; padding-block: 20px 32px }
+  h1 { font-size: min(11vw, 4rem) }
+  :lang(ja) h1, :lang(zh) h1 { font-size: min(9.2vw, 3.8rem) }
+  .intro p { margin: 16px 0; max-width: 100% }
+  .store { font-size: .93rem; padding: 12px 16px }
+  .devices { width: min(78%, 306px); margin-top: 28px }
+  .devices::before { left: -12% }
+  .devices::after { left: 10% }
+  .sports { gap: 16px 24px; padding-block: 22px }
+  .sports li { flex-direction: column; font-size: .9rem }
+  .controls { padding-top: 36px }
+  figure { flex-basis: min(76vw, 290px) }
 }
-@media (max-width: 510px) {
-  nav { justify-content: center; column-gap: 20px }
-  nav::after { content: ""; width: 100% }
-  details { margin-left: auto }
+@media (max-width: 520px) {
+  nav > a:not(.brand) { order: 1 }
+  nav { justify-content: center; column-gap: 22px }
+  nav::after { content: ""; width: 100%; margin-top: -12px }
+}
+@media (max-width: 520px) {
+  .sports { column-gap: 0 }
+  .sports li { width: 33.33%; text-align: center; padding: 0 3px }
 }
