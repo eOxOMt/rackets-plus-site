@@ -4,9 +4,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rackets+ · Cinco deportes. Un marcador.</title>
 <link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=3">
 <script defer src="../store.js"></script>
-<script defer src="../gallery.js"></script>
+<script defer src="../gallery.js?v=3"></script>
+<body class="home">
 <nav>
 <a class="brand" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Rackets+</a>
 <a href="support.html">Ayuda</a> <a href="privacy.html">Privacidad</a>
@@ -18,66 +19,65 @@
 <a lang="ja" hreflang="ja" href="../ja/index.html">日本語</a></div>
 </details>
 </nav>
-<main>
-<header>
+<main aria-label="Explora la app">
+<div class="tour" tabindex="0">
+<section>
   <div class="intro">
     <h1>Cinco deportes.<br>Un marcador.</h1>
     <p>Anota puntos con un toque en el iPhone o Apple Watch. Puedes deshacer una jugada incluso sin conexión. Gratis y sin cuenta.</p>
+<ul class="sports">
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>Tenis</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>Pickleball</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>Tenis de mesa</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>Bádminton</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>Squash</li>
+</ul>
     <a class="store" aria-disabled="true">Próximamente en el App Store</a>
   </div>
   <div class="devices">
     <a class="phone" href="../screens/score.webp"><img width="900" height="1957" fetchpriority="high" src="../screens/score.webp" alt="Tenis en el iPhone con 30–15"></a>
     <a class="watch" href="../screens/watch.webp"><img width="416" height="496" src="../screens/watch.webp" alt="Marcador en el Apple Watch"></a>
   </div>
-</header>
-<ul class="sports">
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>Tenis</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>Pickleball</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>Tenis de mesa</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>Bádminton</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>Squash</li>
-</ul>
-<section>
-  <div class="controls">
-    <h2 id="tour">Explora la app</h2>
-    <button hidden aria-label="Pantalla anterior">←</button>
-    <button hidden aria-label="Pantalla siguiente">→</button>
-  </div>
-  <div class="gallery" tabindex="0" role="region" aria-labelledby="tour">
-  <figure>
-    <a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · Todo empieza aquí"></a>
-    <figcaption><h3><span>01</span>Todo empieza aquí</h3><p>Inicia un partido o continúa donde lo dejaste.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · Prepara el partido"></a>
-    <figcaption><h3><span>02</span>Prepara el partido</h3><p>Elige el deporte, la modalidad individual o de dobles y el dispositivo que llevará el marcador sin conexión.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · Cambio de planes"></a>
-    <figcaption><h3><span>03</span>Cambio de planes</h3><p>Abre las opciones para modificar el partido o terminarlo antes de tiempo.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · Pon nombre a cada lado"></a>
-    <figcaption><h3><span>04</span>Pon nombre a cada lado</h3><p>Cambia el título del partido y los nombres de los jugadores mientras juegas.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · Consulta el resultado"></a>
-    <figcaption><h3><span>05</span>Consulta el resultado</h3><p>Comprueba quién ganó y cómo quedó el marcador antes de salir de la pista.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · Busca partidos anteriores"></a>
-    <figcaption><h3><span>06</span>Busca partidos anteriores</h3><p>Explora tu historial. Los resultados se guardan en tus dispositivos.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · Repasa el partido"></a>
-    <figcaption><h3><span>07</span>Repasa el partido</h3><p>Abre un partido terminado para ver el resultado o deshacer la última jugada y seguir jugando.</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · A tu gusto"></a>
-    <figcaption><h3><span>08</span>A tu gusto</h3><p>Elige la apariencia y consulta el estado de la sincronización. Tras jugar sin conexión, abre ambas apps para sincronizar.</p></figcaption>
-  </figure>
-  </div>
 </section>
+<section>
+  <div class="intro"><h2>Todo empieza aquí</h2><p>Inicia un partido o continúa donde lo dejaste.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · Todo empieza aquí"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Prepara el partido</h2><p>Elige el deporte, la modalidad individual o de dobles y el dispositivo que llevará el marcador sin conexión.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · Prepara el partido"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Cambio de planes</h2><p>Abre las opciones para modificar el partido o terminarlo antes de tiempo.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · Cambio de planes"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Pon nombre a cada lado</h2><p>Cambia el título del partido y los nombres de los jugadores mientras juegas.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · Pon nombre a cada lado"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Consulta el resultado</h2><p>Comprueba quién ganó y cómo quedó el marcador antes de salir de la pista.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · Consulta el resultado"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Busca partidos anteriores</h2><p>Explora tu historial. Los resultados se guardan en tus dispositivos.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · Busca partidos anteriores"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>Repasa el partido</h2><p>Abre un partido terminado para ver el resultado o deshacer la última jugada y seguir jugando.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · Repasa el partido"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>A tu gusto</h2><p>Elige la apariencia y consulta el estado de la sincronización. Tras jugar sin conexión, abre ambas apps para sincronizar.</p></div>
+  <div class="devices single"><a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · A tu gusto"></a></div>
+</section>
+</div>
+<div class="controls" hidden>
+  <button aria-label="Pantalla anterior">←</button>
+  <div class="steps"></div>
+  <output aria-live="polite">01 / 09</output>
+  <button aria-label="Pantalla siguiente">→</button>
+</div>
 </main>
-<footer><span>Rackets+</span><a href="support.html">Ayuda</a> <a href="privacy.html">Privacidad</a></footer>
+</body>
 </html>

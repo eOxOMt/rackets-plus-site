@@ -4,9 +4,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rackets+ · 五種運動， 一個計分板。</title>
 <link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=3">
 <script defer src="../store.js"></script>
-<script defer src="../gallery.js"></script>
+<script defer src="../gallery.js?v=3"></script>
+<body class="home">
 <nav>
 <a class="brand" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Rackets+</a>
 <a href="support.html">支援</a> <a href="privacy.html">隱私</a>
@@ -18,66 +19,65 @@
 <a lang="ja" hreflang="ja" href="../ja/index.html">日本語</a></div>
 </details>
 </nav>
-<main>
-<header>
+<main aria-label="瀏覽 App 畫面">
+<div class="tour" tabindex="0">
+<section>
   <div class="intro">
     <h1>五種運動，<br>一個計分板。</h1>
     <p>在 iPhone 或 Apple Watch 上輕點記分。即使離線也能復原上一分。免費使用，無須註冊。</p>
+<ul class="sports">
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>網球</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>匹克球</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>桌球</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>羽球</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>壁球</li>
+</ul>
     <a class="store" aria-disabled="true">即將登上 App Store</a>
   </div>
   <div class="devices">
     <a class="phone" href="../screens/score.webp"><img width="900" height="1957" fetchpriority="high" src="../screens/score.webp" alt="iPhone 上的網球比分為 30–15"></a>
     <a class="watch" href="../screens/watch.webp"><img width="416" height="496" src="../screens/watch.webp" alt="用 Apple Watch 記分"></a>
   </div>
-</header>
-<ul class="sports">
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>網球</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>匹克球</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>桌球</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>羽球</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>壁球</li>
-</ul>
-<section>
-  <div class="controls">
-    <h2 id="tour">瀏覽 App 畫面</h2>
-    <button hidden aria-label="上一張">←</button>
-    <button hidden aria-label="下一張">→</button>
-  </div>
-  <div class="gallery" tabindex="0" role="region" aria-labelledby="tour">
-  <figure>
-    <a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · 從首頁開始"></a>
-    <figcaption><h3><span>01</span>從首頁開始</h3><p>建立新比賽，或繼續上次未完成的比賽。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 設定比賽"></a>
-    <figcaption><h3><span>02</span>設定比賽</h3><p>選擇運動項目、單打或雙打，並指定離線時用哪台裝置記分。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 隨時調整"></a>
-    <figcaption><h3><span>03</span>隨時調整</h3><p>開啟比賽選項，修改比賽資訊或提前結束比賽。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 為球員添上姓名"></a>
-    <figcaption><h3><span>04</span>為球員添上姓名</h3><p>比賽中也能修改比賽標題和球員姓名。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 查看賽果"></a>
-    <figcaption><h3><span>05</span>查看賽果</h3><p>離場前確認獲勝方和最終比分。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 查找過往比賽"></a>
-    <figcaption><h3><span>06</span>查找過往比賽</h3><p>瀏覽保存在自己裝置上的比賽記錄。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 回顧比分"></a>
-    <figcaption><h3><span>07</span>回顧比分</h3><p>開啟已結束的比賽查看比分，也可以復原最後一回合，繼續比賽。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 按喜好設定"></a>
-    <figcaption><h3><span>08</span>按喜好設定</h3><p>選擇外觀，查看同步狀態。離線比賽後，同時開啟兩台裝置上的 App 即可同步。</p></figcaption>
-  </figure>
-  </div>
 </section>
+<section>
+  <div class="intro"><h2>從首頁開始</h2><p>建立新比賽，或繼續上次未完成的比賽。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · 從首頁開始"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>設定比賽</h2><p>選擇運動項目、單打或雙打，並指定離線時用哪台裝置記分。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 設定比賽"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>隨時調整</h2><p>開啟比賽選項，修改比賽資訊或提前結束比賽。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 隨時調整"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>為球員添上姓名</h2><p>比賽中也能修改比賽標題和球員姓名。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 為球員添上姓名"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>查看賽果</h2><p>離場前確認獲勝方和最終比分。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 查看賽果"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>查找過往比賽</h2><p>瀏覽保存在自己裝置上的比賽記錄。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 查找過往比賽"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>回顧比分</h2><p>開啟已結束的比賽查看比分，也可以復原最後一回合，繼續比賽。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 回顧比分"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>按喜好設定</h2><p>選擇外觀，查看同步狀態。離線比賽後，同時開啟兩台裝置上的 App 即可同步。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 按喜好設定"></a></div>
+</section>
+</div>
+<div class="controls" hidden>
+  <button aria-label="上一張">←</button>
+  <div class="steps"></div>
+  <output aria-live="polite">01 / 09</output>
+  <button aria-label="下一張">→</button>
+</div>
 </main>
-<footer><span>Rackets+</span><a href="support.html">支援</a> <a href="privacy.html">隱私</a></footer>
+</body>
 </html>

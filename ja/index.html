@@ -4,9 +4,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rackets+ · 5つの競技を、 ひとつのアプリで。</title>
 <link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=3">
 <script defer src="../store.js"></script>
-<script defer src="../gallery.js"></script>
+<script defer src="../gallery.js?v=3"></script>
+<body class="home">
 <nav>
 <a class="brand" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Rackets+</a>
 <a href="support.html">サポート</a> <a href="privacy.html">プライバシー</a>
@@ -18,66 +19,65 @@
 <a lang="es" hreflang="es" href="../es/index.html">Español</a></div>
 </details>
 </nav>
-<main>
-<header>
+<main aria-label="アプリの画面">
+<div class="tour" tabindex="0">
+<section>
   <div class="intro">
     <h1>5つの競技を、<br>ひとつのアプリで。</h1>
     <p>iPhone や Apple Watch でタップして得点を記録。オフラインでも直前の得点を取り消せます。無料で登録不要です。</p>
+<ul class="sports">
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>テニス</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>ピックルボール</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>卓球</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>バドミントン</li>
+  <li><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>スカッシュ</li>
+</ul>
     <a class="store" aria-disabled="true">App Store で近日公開</a>
   </div>
   <div class="devices">
     <a class="phone" href="../screens/score.webp"><img width="900" height="1957" fetchpriority="high" src="../screens/score.webp" alt="iPhone のテニスのスコアは 30–15"></a>
     <a class="watch" href="../screens/watch.webp"><img width="416" height="496" src="../screens/watch.webp" alt="Apple Watch で得点を記録"></a>
   </div>
-</header>
-<ul class="sports">
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><path d="M6 18Q24 20 18 42M30 6Q24 28 42 30"/></svg>テニス</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="2"/><circle cx="24" cy="12" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="19" r="2"/><circle cx="13" cy="30" r="2"/><circle cx="35" cy="19" r="2"/><circle cx="35" cy="30" r="2"/></svg>ピックルボール</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 26C4 9 30 -4 40 12S30 41 20 33L10 44 4 38Z M13 26L20 33"/><circle cx="7" cy="10" r="4"/></svg>卓球</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 29L15 4 25 7 33 15 44 20 19 40Z M8 29Q1 36 8 42T19 40 M14 34L33 15M11 31L25 7 M17 37L36 18 M9 24L24 38"/></svg>バドミントン</li>
-  <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="29" cy="13" r="1"/><circle cx="34" cy="18" r="1"/><path d="M12 25Q13 34 22 36"/></svg>スカッシュ</li>
-</ul>
-<section>
-  <div class="controls">
-    <h2 id="tour">アプリの画面</h2>
-    <button hidden aria-label="前の画面">←</button>
-    <button hidden aria-label="次の画面">→</button>
-  </div>
-  <div class="gallery" tabindex="0" role="region" aria-labelledby="tour">
-  <figure>
-    <a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · ホームから試合へ"></a>
-    <figcaption><h3><span>01</span>ホームから試合へ</h3><p>新しい試合を始めたり、中断した試合を再開したりできます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 試合の準備"></a>
-    <figcaption><h3><span>02</span>試合の準備</h3><p>競技とシングルスかダブルスを選び、オフラインで得点を記録するデバイスを決めます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 試合中の変更も簡単"></a>
-    <figcaption><h3><span>03</span>試合中の変更も簡単</h3><p>試合オプションから詳細を編集したり、途中で試合を終了したりできます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 選手名を入力"></a>
-    <figcaption><h3><span>04</span>選手名を入力</h3><p>試合中でもタイトルや選手名を変更できます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 最終スコアを確認"></a>
-    <figcaption><h3><span>05</span>最終スコアを確認</h3><p>コートを離れる前に、勝者と最終スコアを確認できます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 過去の試合を探す"></a>
-    <figcaption><h3><span>06</span>過去の試合を探す</h3><p>デバイスに保存された試合履歴から結果を探せます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 結果を振り返る"></a>
-    <figcaption><h3><span>07</span>結果を振り返る</h3><p>終了した試合を開いてスコアを確認。最後のラリーを取り消して試合を再開することもできます。</p></figcaption>
-  </figure>
-  <figure>
-    <a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 自分好みに設定"></a>
-    <figcaption><h3><span>08</span>自分好みに設定</h3><p>外観を選んだり、同期状況を確認したりできます。オフラインでの試合後は両方のアプリを開いて同期しましょう。</p></figcaption>
-  </figure>
-  </div>
 </section>
+<section>
+  <div class="intro"><h2>ホームから試合へ</h2><p>新しい試合を始めたり、中断した試合を再開したりできます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/home.webp"><img width="900" height="1957" loading="lazy" src="../screens/home.webp" alt="Rackets+ · ホームから試合へ"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>試合の準備</h2><p>競技とシングルスかダブルスを選び、オフラインで得点を記録するデバイスを決めます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/setup.webp"><img width="900" height="1957" loading="lazy" src="../screens/setup.webp" alt="Rackets+ · 試合の準備"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>試合中の変更も簡単</h2><p>試合オプションから詳細を編集したり、途中で試合を終了したりできます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/options.webp"><img width="900" height="1957" loading="lazy" src="../screens/options.webp" alt="Rackets+ · 試合中の変更も簡単"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>選手名を入力</h2><p>試合中でもタイトルや選手名を変更できます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/edit.webp"><img width="900" height="1957" loading="lazy" src="../screens/edit.webp" alt="Rackets+ · 選手名を入力"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>最終スコアを確認</h2><p>コートを離れる前に、勝者と最終スコアを確認できます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/result.webp"><img width="900" height="1957" loading="lazy" src="../screens/result.webp" alt="Rackets+ · 最終スコアを確認"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>過去の試合を探す</h2><p>デバイスに保存された試合履歴から結果を探せます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/history.webp"><img width="900" height="1957" loading="lazy" src="../screens/history.webp" alt="Rackets+ · 過去の試合を探す"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>結果を振り返る</h2><p>終了した試合を開いてスコアを確認。最後のラリーを取り消して試合を再開することもできます。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/detail.webp"><img width="900" height="1957" loading="lazy" src="../screens/detail.webp" alt="Rackets+ · 結果を振り返る"></a></div>
+</section>
+<section>
+  <div class="intro"><h2>自分好みに設定</h2><p>外観を選んだり、同期状況を確認したりできます。オフラインでの試合後は両方のアプリを開いて同期しましょう。</p></div>
+  <div class="devices single"><a class="phone" href="../screens/settings.webp"><img width="900" height="1957" loading="lazy" src="../screens/settings.webp" alt="Rackets+ · 自分好みに設定"></a></div>
+</section>
+</div>
+<div class="controls" hidden>
+  <button aria-label="前の画面">←</button>
+  <div class="steps"></div>
+  <output aria-live="polite">01 / 09</output>
+  <button aria-label="次の画面">→</button>
+</div>
 </main>
-<footer><span>Rackets+</span><a href="support.html">サポート</a> <a href="privacy.html">プライバシー</a></footer>
+</body>
 </html>
