@@ -9,7 +9,7 @@
 * { box-sizing: border-box }
 body { margin: 0; font: 1.1rem/1.55 system-ui, sans-serif; background: var(--canvas); color: var(--ink) }
 a { color: inherit; text-underline-offset: 4px }
-nav, footer, .brand, .controls { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
+nav, footer, .brand { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
 nav, footer { padding: 19px var(--gutter); font-size: 1rem; font-weight: 650; flex-wrap: wrap }
 nav { background: var(--mint) }
 .brand { margin-right: auto; gap: 10px; font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em }
@@ -89,24 +89,18 @@ section:nth-child(even) .devices::before { background-color: var(--lime) }
 .single .phone { margin: auto }
 .watch { position: absolute; width: 37%; left: 0; bottom: 7%; border-radius: 27%; outline: 2px solid #888 }
 .devices img { display: block; width: 100%; height: auto }
-.controls { justify-content: center; padding: 14px 0 max(16px, env(safe-area-inset-bottom)); gap: 18px }
+.steps { display: flex; justify-content: center; padding: 14px 0 max(16px, env(safe-area-inset-bottom)); }
 button { cursor: pointer; border: 0; background: transparent; padding: 0; color: var(--ink) }
-.controls > button { width: 50px; height: 50px; border-radius: 50%; background: var(--ink); color: var(--lime); font: 26px system-ui }
-.controls > button:disabled { opacity: .35; cursor: default }
-.steps { display: flex }
 .steps button { width: 30px; height: 44px; display: grid; place-items: center }
 .steps button::before { content: ""; width: 8px; height: 8px; border-radius: 10px; background: #25272655 }
 .steps [aria-current=true]::before { width: 22px; background: var(--ink) }
 .steps button:hover::before { background: var(--ink) }
-output { font: 600 14px monospace }
 @media (max-width: 760px) {
   nav, footer { padding-block: 12px; font-size: .85rem; gap: 10px }
   .brand { font-size: 1rem; gap: 5px }
   .brand img { width: 28px; height: 28px }
   summary { padding: 4px 7px }
-  .controls { gap: 9px; padding-block: 8px max(12px, env(safe-area-inset-bottom)) }
-  .controls > button { width: 44px; height: 44px }
-  .steps button { width: 24px }
+  .steps { padding-block: 8px max(12px, env(safe-area-inset-bottom)) }
   .steps [aria-current=true]::before { width: 18px }
 }
 @media (max-width: 760px) and (orientation: portrait) {
@@ -125,8 +119,6 @@ output { font: 600 14px monospace }
 @media (max-width: 470px) {
   nav { gap: 8px; font-size: .78rem; flex-wrap: nowrap }
   .brand img { display: none }
-  .steps { display: none }
-  .controls { gap: 32px }
   nav a, summary { white-space: nowrap }
 }
 @media (max-height: 550px) and (orientation: landscape) {
@@ -145,5 +137,5 @@ output { font: 600 14px monospace }
   .sports { margin-block: 8px }
   .intro p { margin-top: 8px }
   .devices:not(.single) { --width: 17svh }
-  .controls { padding-block: 4px max(6px, env(safe-area-inset-bottom)) }
+  .steps { padding-block: 4px max(6px, env(safe-area-inset-bottom)) }
 }
