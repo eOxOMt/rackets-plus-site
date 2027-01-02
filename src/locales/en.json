@@ -183,9 +183,7 @@
     "scoringFeedback": "Use Larger text to enlarge labels and scores. Turn on Spoken scores to hear each confirmed score or Distinct scoring haptics to feel different vibrations for each team.",
     "contrastAndShapes": "Increase contrast makes the court and score buttons easier to see. Differentiate without color marks Team A with a circle, Team B with a diamond and the serving team with an arrow.",
     "voiceControl": "<strong>iPhone · Voice Control labels</strong> Turn on Voice Control in iPhone Settings → Accessibility. Say “Tap Team A” or “Tap Team B”. You can also say “Tap” followed by a unique player name or “Undo”.",
-    "spokenScores": "<strong>iPhone · Spoken scores</strong> Plays even in Silent mode. Turn up media volume to hear scores.",
-    "previewHeading": "Why does the app preview show artwork?",
-    "previewText": "When Rackets+ goes into the background, it covers the scoreboard with the welcome artwork. Reopen the app to see the current score."
+    "spokenScores": "<strong>iPhone · Spoken scores</strong> Plays even in Silent mode. Turn up media volume to hear scores."
   },
   "privacyPage": {
     "title": "Privacy Policy",

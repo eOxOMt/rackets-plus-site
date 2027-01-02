@@ -185,9 +185,7 @@
     "scoringFeedback": "“放大文字”可放大文字和比分。“语音播报比分”会在每个回合确认后读出比分。“按队伍区分振动”让你通过不同振动辨别队伍。",
     "contrastAndShapes": "“增强对比度”让球场和得分按钮更清晰。“不用颜色区分”用圆形表示 A 队，菱形表示 B 队，箭头表示发球队。",
     "voiceControl": "<strong>iPhone · 语音控制标签</strong> 在 iPhone 的“设置”→“辅助功能”中开启“语音控制”，然后说“轻点 A 队”或“轻点 B 队”。 也可以说“轻点”加上不重复的球员姓名，或说“轻点撤销”。",
-    "spokenScores": "<strong>iPhone · 语音播报比分</strong> 静音模式下也会播报比分。请调高媒体音量以听清比分。",
-    "previewHeading": "为什么应用预览中会显示插图？",
-    "previewText": "Rackets+ 进入后台时，欢迎画面的插图会遮住记分牌。重新打开应用即可查看当前比分。"
+    "spokenScores": "<strong>iPhone · 语音播报比分</strong> 静音模式下也会播报比分。请调高媒体音量以听清比分。"
   },
   "privacyPage": {
     "title": "隐私政策",

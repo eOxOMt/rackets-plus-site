@@ -185,9 +185,7 @@
     "scoringFeedback": "「放大文字」可放大文字和比分。「語音播報比分」會在每個回合確認後讀出比分。「依隊伍區分震動」讓你透過不同震動辨別隊伍。",
     "contrastAndShapes": "「提高對比」讓球場和得分按鈕更清晰。「不靠顏色區分」以圓形代表 A 隊、菱形代表 B 隊，並以箭頭標示發球隊伍。",
     "voiceControl": "<strong>iPhone · 語音控制標籤</strong> 在 iPhone 的「設定」→「輔助使用」中開啟「語音控制」，然後說「點一下 A 隊」或「點一下 B 隊」。 你也可以說「點一下」加上不重複的球員姓名，或說「點一下復原」。",
-    "spokenScores": "<strong>iPhone · 語音播報比分</strong> 靜音模式下也會播報比分。請調高媒體音量以聽清比分。",
-    "previewHeading": "為什麼 App 預覽會顯示插圖？",
-    "previewText": "Rackets+ 進入背景時，歡迎畫面的插圖會遮住計分板。重新開啟 App 即可查看目前比分。"
+    "spokenScores": "<strong>iPhone · 語音播報比分</strong> 靜音模式下也會播報比分。請調高媒體音量以聽清比分。"
   },
   "privacyPage": {
     "title": "隱私政策",

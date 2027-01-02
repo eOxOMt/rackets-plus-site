@@ -195,9 +195,7 @@
     "scoringFeedback": "Texto más grande amplía las etiquetas y el marcador. Anunciar el marcador lee el resultado tras cada jugada confirmada. Vibración por equipo permite distinguir los equipos por el tacto.",
     "contrastAndShapes": "Aumentar contraste mejora la visibilidad de la pista y los botones de puntuación. Diferenciar sin color indica el Equipo A con un círculo, el Equipo B con un rombo y el equipo al saque con una flecha.",
     "voiceControl": "<strong>iPhone · Etiquetas de Control por voz</strong> Activa Control por voz en Ajustes → Accesibilidad del iPhone. Di «Tocar Equipo A» o «Tocar Equipo B». También puedes decir «Tocar» seguido del nombre de un jugador que no se repita o de «Deshacer».",
-    "spokenScores": "<strong>iPhone · Anunciar el marcador</strong> Funciona incluso en modo Silencio. Sube el volumen multimedia para oír el marcador.",
-    "previewHeading": "¿Por qué aparece una ilustración en la vista previa?",
-    "previewText": "Cuando Rackets+ pasa a segundo plano, la ilustración de bienvenida cubre el marcador. Vuelve a abrir la app para ver el resultado actual."
+    "spokenScores": "<strong>iPhone · Anunciar el marcador</strong> Funciona incluso en modo Silencio. Sube el volumen multimedia para oír el marcador."
   },
   "privacyPage": {
     "title": "Política de privacidad",

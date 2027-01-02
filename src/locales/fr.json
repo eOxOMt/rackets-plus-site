@@ -195,9 +195,7 @@
     "scoringFeedback": "Texte agrandi augmente la taille du texte et des scores. Annonce du score lit le score après chaque échange confirmé. Vibrations par équipe permet de distinguer les équipes au toucher.",
     "contrastAndShapes": "Augmenter le contraste rend le terrain et les boutons de score plus visibles. Différencier sans couleur indique l’Équipe A par un cercle, l’Équipe B par un losange et l’équipe au service par une flèche.",
     "voiceControl": "<strong>iPhone · Libellés de Contrôle vocal</strong> Sur l’iPhone, activez Contrôle vocal dans Réglages → Accessibilité. Dites « Toucher Équipe A » ou « Toucher Équipe B ». Vous pouvez aussi dire « Toucher » suivi d’un nom de joueur unique ou du mot « Annuler ».",
-    "spokenScores": "<strong>iPhone · Annonce du score</strong> Fonctionne même en mode Silence. Augmentez le volume multimédia pour entendre le score.",
-    "previewHeading": "Pourquoi l’aperçu affiche-t-il une illustration ?",
-    "previewText": "Quand Rackets+ passe en arrière-plan, l’illustration de bienvenue recouvre le tableau des scores. Rouvrez l’app pour voir le score actuel."
+    "spokenScores": "<strong>iPhone · Annonce du score</strong> Fonctionne même en mode Silence. Augmentez le volume multimédia pour entendre le score."
   },
   "privacyPage": {
     "title": "Politique de confidentialité",
