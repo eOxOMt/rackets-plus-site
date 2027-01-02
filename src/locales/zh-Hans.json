@@ -1,6 +1,9 @@
 {
   "name": "简体中文",
   "language": "语言",
+  "backToTop": "返回顶部",
+  "menu": "菜单",
+  "closeMenu": "关闭菜单",
   "support": "支持",
   "privacy": "隐私",
   "rulebook": "比赛规则",

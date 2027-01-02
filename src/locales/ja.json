@@ -1,6 +1,9 @@
 {
   "name": "日本語",
   "language": "言語",
+  "backToTop": "ページ上部へ戻る",
+  "menu": "メニュー",
+  "closeMenu": "メニューを閉じる",
   "support": "サポート",
   "privacy": "プライバシー",
   "rulebook": "ルール",

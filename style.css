@@ -12,6 +12,7 @@ a { color: inherit; text-underline-offset: 4px }
 nav, footer, .brand { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
 nav, footer { padding: 19px var(--gutter); font-size: 1rem; font-weight: 650; flex-wrap: wrap }
 nav { background: var(--mint) }
+.nav-links { display: flex; gap: inherit; align-items: center }
 .brand { margin-right: auto; gap: 10px; font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em }
 .brand img { border-radius: 23% }
 nav a, footer a { text-decoration: none }
@@ -25,6 +26,8 @@ article { max-width: min(90%, 740px); margin: 4rem auto; overflow-wrap: anywhere
 article h1 { font-size: clamp(2.75rem, 6vw, 4.5rem) }
 article h2 { font-size: 1.5rem; margin-top: 1.8em; letter-spacing: -.03em }
 footer { background: var(--lavender); margin-top: 40px }
+footer a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--canvas) }
+footer a:hover { background: var(--lime) }
 footer span { margin-right: auto; font-weight: 850 }
 [hidden] { display: none !important }
 .home {
@@ -128,7 +131,7 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
   .tour > section:first-child .sports { margin-block: var(--space); gap: 10px 16px }
 }
 @media (max-width: 470px) {
-  nav { gap: 8px; font-size: .78rem; flex-wrap: wrap }
+  nav { gap: 8px; font-size: .78rem }
   .brand img { display: none }
   nav a, nav summary { white-space: nowrap }
 }
@@ -164,9 +167,30 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
 .rules h2, .rules h3 { margin: 18px 24px 0; font-size: 1.15rem }
 .rules h3 { font-size: 1rem; background: var(--lavender); padding: 3px 10px; border-radius: 6px; width: fit-content }
 @media (max-width: 600px) {
-  nav { flex-wrap: wrap }
-  nav details { order: -1 }
-  nav .brand { order: -2; flex-basis: 50% }
-  nav > a:not(.brand) { flex: auto; text-align: center }
+  nav { padding-block: 6px }
+  nav .menu-toggle { margin-right: -8px }
   .rules { margin-block: 2rem }
+}
+
+nav button:not([hidden]) { display: grid; place-items: center; width: 44px; height: 44px }
+html:has(#menu[open]) { overflow: hidden }
+#menu {
+  margin: 0 0 0 auto;
+  width: min(84vw, 340px);
+  height: 100%;
+  max-height: none;
+  border: 0;
+  padding: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 1.1rem;
+}
+#menu::backdrop { background: #15201966 }
+#menu header { display: flex; align-items: center; justify-content: space-between; background: var(--mint); padding: 8px 12px 8px 24px }
+#menu strong { font-size: 1.25rem; font-weight: 850; letter-spacing: -.06em }
+#menu .nav-links { display: block; padding: 8px 24px }
+#menu a { display: block; padding-block: 16px }
+@media (prefers-reduced-motion: no-preference) {
+  #menu[open] { animation: slide-in .2s ease-out }
+  @keyframes slide-in { from { transform: translateX(100%) } }
 }

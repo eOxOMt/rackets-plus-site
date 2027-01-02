@@ -1,6 +1,9 @@
 {
   "name": "한국어",
   "language": "언어",
+  "backToTop": "맨 위로",
+  "menu": "메뉴",
+  "closeMenu": "메뉴 닫기",
   "support": "지원",
   "privacy": "개인정보",
   "rulebook": "경기 규칙",

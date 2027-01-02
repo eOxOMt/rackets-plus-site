@@ -6,14 +6,17 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rackets+ · 5つの競技を、 ひとつのアプリで。</title>
-<link rel="icon" href="../icon.png">
-<link rel="stylesheet" href="../style.css?v=7">
+<link rel="icon" href="../icon.png?v=10">
+<link rel="stylesheet" href="../style.css?v=10">
+<script defer src="../navigation.js"></script>
 <script defer src="../store.js"></script>
 <script defer src="../gallery.js?v=4"></script>
 <body class="home">
-<nav>
-<a class="brand" href="index.html"><img src="../icon.png" alt="" width="40" height="40">Rackets+</a>
+<nav id="top" tabindex="-1">
+<a class="brand" href="index.html"><img src="../icon.png?v=10" alt="" width="40" height="40">Rackets+</a>
+<div class="nav-links">
 <a href="rulebook.html">ルール</a> <a href="support.html">サポート</a> <a href="privacy.html">プライバシー</a>
+</div>
 <details>
 <summary aria-label="言語 · 日本語">日本語</summary>
 <div><a lang="en" hreflang="en" href="../index.html">English</a>
@@ -23,6 +26,15 @@
 <a lang="ko" hreflang="ko" href="../ko/index.html">한국어</a>
 <a lang="fr" hreflang="fr" href="../fr/index.html">Français</a></div>
 </details>
+<button class="menu-toggle" aria-label="メニュー" aria-haspopup="dialog" aria-controls="menu" hidden>
+<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+<dialog id="menu" aria-label="メニュー">
+<header><strong>Rackets+</strong>
+<button aria-label="メニューを閉じる" autofocus>
+<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button></header>
+</dialog>
 </nav>
 <main aria-label="アプリの画面">
 <div class="tour" tabindex="0">
