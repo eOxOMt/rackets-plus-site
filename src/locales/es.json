@@ -38,7 +38,7 @@
     "detailText": "Abre un partido terminado para ver el resultado o deshacer la última jugada y seguir jugando.",
     "detailAlt": "Rackets+ · Repasa el partido",
     "settingsHeading": "A tu gusto",
-    "settingsText": "Elige la apariencia y consulta el estado de la sincronización. Tras jugar sin conexión, abre ambas apps para sincronizar.",
+    "settingsText": "Elige el idioma y la apariencia. Tras jugar sin conexión, abre ambas apps para sincronizar.",
     "settingsAlt": "Rackets+ · A tu gusto"
   },
   "supportPage": {
@@ -50,14 +50,22 @@
     "scoringText": "Al iniciar un partido, elige qué dispositivo llevará el marcador sin conexión. Para actualizarlo en directo en ambos, mantén abiertas las dos apps.",
     "sync": "Toca el icono del reloj en la esquina superior izquierda de la pantalla de inicio de Rackets+ en el iPhone para ver si hay cambios pendientes. Abre Rackets+ en tu Apple Watch para sincronizar los cambios pendientes. La marca verde indica que no hay cambios pendientes en este iPhone. Si falla la sincronización, toca Reintentar sincronización en el mismo panel.",
     "missingHeading": "¿Falta un partido?",
-    "missingText": "Acerca el iPhone al Apple Watch, abre Rackets+ en ambos y pulsa Reintentar sincronización en Ajustes. Mantén ambas apps instaladas mientras haya actualizaciones pendientes.",
+    "missingText": "Acerca el iPhone al Apple Watch, abre Rackets+ en ambos y toca el icono del reloj en la pantalla principal de Rackets+ en el iPhone y pulsa Reintentar sincronización. Mantén ambas apps instaladas mientras haya actualizaciones pendientes.",
     "correctionHeading": "Corregir el marcador",
     "correctionText": "Pulsa Deshacer para anular la última jugada, incluso sin conexión. Para reanudar un partido terminado, ábrelo en Historial y elige Deshacer última jugada.",
     "ratingHeading": "Valorar esta app",
     "ratingText": "Si has instalado Rackets+ desde el App Store en el iPhone, ve a Ajustes → Información → Valorar esta app para escribir una reseña. En TestFlight, esta opción está visible pero desactivada. En la versión del App Store, es posible que se te pida una valoración una sola vez tras completar tres partidos.",
     "helpHeading": "Contacto",
     "email": "Escribe a {email} para pedir ayuda, enviar comentarios o sugerir funciones.",
-    "details": "Incluye la versión de la app, los modelos de los dispositivos y lo ocurrido. Omite los nombres de jugadores y los detalles privados del partido."
+    "details": "Incluye la versión de la app, los modelos de los dispositivos y lo ocurrido. Omite los nombres de jugadores y los detalles privados del partido.",
+    "accessibilityHeading": "Accesibilidad",
+    "accessibilityIntro": "En Ajustes, busca Accesibilidad. Las opciones están desactivadas de forma predeterminada y se sincronizan entre el iPhone y el Apple Watch.",
+    "scoringFeedback": "Texto más grande amplía las etiquetas y el marcador. Anunciar el marcador lee el resultado tras cada jugada confirmada. Vibración por equipo permite distinguir los equipos por el tacto.",
+    "contrastAndShapes": "Aumentar contraste mejora la visibilidad de la pista y los botones de puntuación. Diferenciar sin color indica el Equipo A con un círculo, el Equipo B con un rombo y el equipo al saque con una flecha.",
+    "voiceControl": "<strong>iPhone · Etiquetas de Control por voz</strong> Activa Control por voz en Ajustes → Accesibilidad del iPhone. Di «Tocar Equipo A» o «Tocar Equipo B». También puedes decir «Tocar» seguido del nombre de un jugador que no se repita o de «Deshacer».",
+    "spokenScores": "<strong>iPhone · Anunciar el marcador</strong> Funciona incluso en modo Silencio. Sube el volumen multimedia para oír el marcador.",
+    "previewHeading": "¿Por qué aparece una ilustración en la vista previa?",
+    "previewText": "Cuando Rackets+ pasa a segundo plano, la ilustración de bienvenida cubre el marcador. Vuelve a abrir la app para ver el resultado actual."
   },
   "privacyPage": {
     "title": "Política de privacidad",
@@ -67,7 +75,7 @@
     "storageText": "Rackets+ guarda los nombres de los jugadores, títulos, marcadores e historial de jugadas en tu iPhone y Apple Watch. No necesitas cuenta. La app no sube partidos a una base de datos en la nube ni los envía al desarrollador.",
     "backup": "Si usas Copia en iCloud, Apple puede incluir estos datos en las copias del dispositivo. Puedes gestionarlas en los ajustes de iCloud.",
     "syncHeading": "Sincronización de partidos",
-    "syncText": "El iPhone y el Apple Watch enlazados intercambian datos de partidos y órdenes de puntuación mediante WatchConnectivity de Apple. Si un dispositivo está sin conexión, las transferencias pueden quedar en la cola del sistema. La app coordina el marcador con un identificador aleatorio del dispositivo y guarda tus preferencias en cada dispositivo. El idioma y la apariencia se sincronizan entre ambos dispositivos.",
+    "syncText": "El iPhone y el Apple Watch enlazados intercambian datos de partidos y órdenes de puntuación mediante WatchConnectivity de Apple. Si un dispositivo está sin conexión, las transferencias pueden quedar en la cola del sistema. La app coordina el marcador con un identificador aleatorio del dispositivo y guarda tus preferencias en cada dispositivo. El idioma, la apariencia y las preferencias de accesibilidad se sincronizan entre ambos dispositivos.",
     "retention": "Rackets+ conserva los detalles, incluidas fechas, ajustes y correcciones, hasta que elimines el partido. Cambiar el nombre de un jugador modifica el nombre visible. El original permanece en el historial hasta la eliminación. Rackets+ no vende tus datos ni te rastrea en apps o sitios web de otras empresas.",
     "siriHeading": "Siri y Atajos",
     "siriText": "Rackets+ facilita a Siri y Atajos los nombres y números de los jugadores activos para sugerencias y anotaciones. Anotar requiere autenticación del dispositivo. Puedes usar apodos, gestionar sugerencias de Siri en los ajustes del sistema y eliminar atajos guardados en Atajos. Apple procesa las solicitudes de voz según tus ajustes y su política de privacidad.",
@@ -76,7 +84,7 @@
     "tipsHeading": "Propinas opcionales",
     "tipsText": "Apple procesa las propinas en el App Store. Rackets+ verifica el producto y la transacción en tu dispositivo y no recibe los datos de tu tarjeta. Eliminar un partido no borra el registro de compras de Apple.",
     "deletionHeading": "Eliminación y copias de seguridad",
-    "deletionText": "Elimina un partido de la lista para borrar localmente sus nombres, marcadores y eventos. Ajustes indica si falta la confirmación del dispositivo enlazado. Abre ambas apps y reintenta la sincronización para completar el proceso. Puede quedar una copia sin conexión hasta que se reconecten. La app conserva el identificador del partido, la hora de eliminación y el estado de confirmación para evitar que actualizaciones antiguas lo restauren.",
+    "deletionText": "Elimina un partido de la lista para borrar localmente sus nombres, marcadores y eventos. El panel del icono del reloj en la pantalla principal del iPhone indica si falta la confirmación del dispositivo enlazado. Abre ambas apps y reintenta la sincronización para completar el proceso. Puede quedar una copia sin conexión hasta que se reconecten. La app conserva el identificador del partido, la hora de eliminación y el estado de confirmación para evitar que actualizaciones antiguas lo restauren.",
     "copies": "Las copias del sistema pueden incluir versiones anteriores. Eliminar un partido no borra copias existentes ni atajos guardados. Restaurar una copia anterior puede recuperar datos antiguos.",
     "contactHeading": "Contacto",
     "email": "Para consultas sobre privacidad, escribe a {email}. Omite los nombres de jugadores y detalles de partidos al solicitar ayuda."

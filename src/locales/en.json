@@ -38,7 +38,7 @@
     "detailText": "Open a finished match to review the score or undo the last rally and keep playing.",
     "detailAlt": "Rackets+ · Revisit the result",
     "settingsHeading": "Make it yours",
-    "settingsText": "Choose an appearance and check sync status. Open both apps to sync after playing offline.",
+    "settingsText": "Choose your language and appearance. Open both apps to sync after playing offline.",
     "settingsAlt": "Rackets+ · Make it yours"
   },
   "supportPage": {
@@ -50,14 +50,22 @@
     "scoringText": "Choose the device that will keep score offline when you start a match. For live scoring on both devices, keep both apps open.",
     "sync": "Tap the Watch icon at the top left of the iPhone home screen to check for pending changes. Open Rackets+ on your Apple Watch to sync pending changes. A green tick means there are no pending changes on this iPhone. If sync fails, tap Retry Sync in the same panel.",
     "missingHeading": "Missing a match?",
-    "missingText": "Bring your iPhone and Watch together, open Rackets+ on both, then choose Retry Sync in Settings. Keep both apps installed while updates are pending.",
+    "missingText": "Bring your iPhone and Watch together and open Rackets+ on both. On the Rackets+ home screen on iPhone, tap the Watch icon and choose Retry Sync. Keep both apps installed while updates are pending.",
     "correctionHeading": "Correcting a score",
     "correctionText": "Use Undo to reverse the last rally, even offline. To resume a completed match, open it in History and choose Undo last rally.",
     "ratingHeading": "Rate this app",
     "ratingText": "If you installed Rackets+ from the App Store on iPhone, go to Settings → About → Rate this app to leave a review. In TestFlight, this option is visible but disabled. In the App Store version, you may also see a one-time rating request after completing three matches.",
     "helpHeading": "Getting help",
     "email": "Email {email} for help, feedback or feature requests.",
-    "details": "Include the app version, device models and what happened. Leave out player names and private match details."
+    "details": "Include the app version, device models and what happened. Leave out player names and private match details.",
+    "accessibilityHeading": "Accessibility",
+    "accessibilityIntro": "In Settings, find Accessibility. Options are off by default and sync between iPhone and Apple Watch.",
+    "scoringFeedback": "Use Larger text to enlarge labels and scores. Turn on Spoken scores to hear each confirmed score or Distinct scoring haptics to feel different vibrations for each team.",
+    "contrastAndShapes": "Increase contrast makes the court and score buttons easier to see. Differentiate without color marks Team A with a circle, Team B with a diamond and the serving team with an arrow.",
+    "voiceControl": "<strong>iPhone · Voice Control labels</strong> Turn on Voice Control in iPhone Settings → Accessibility. Say “Tap Team A” or “Tap Team B”. You can also say “Tap” followed by a unique player name or “Undo”.",
+    "spokenScores": "<strong>iPhone · Spoken scores</strong> Plays even in Silent mode. Turn up media volume to hear scores.",
+    "previewHeading": "Why does the app preview show artwork?",
+    "previewText": "When Rackets+ goes into the background, it covers the scoreboard with the welcome artwork. Reopen the app to see the current score."
   },
   "privacyPage": {
     "title": "Privacy Policy",
@@ -67,7 +75,7 @@
     "storageText": "Rackets+ saves player names, match titles, scores and rally history locally on your iPhone and Apple Watch. You don’t need an account. Rackets+ doesn’t upload your matches to a cloud database or send them to the developer.",
     "backup": "If you use iCloud Backup, Apple may include match data in your device backups. You can manage these backups in your iCloud settings.",
     "syncHeading": "How matches sync",
-    "syncText": "Your paired iPhone and Apple Watch exchange match data and scoring commands through Apple’s WatchConnectivity. Transfers can wait in a system queue while a device is offline. The app uses a random device identifier to coordinate scoring and saves your preferences on each device. Language and appearance sync between the paired devices.",
+    "syncText": "Your paired iPhone and Apple Watch exchange match data and scoring commands through Apple’s WatchConnectivity. Transfers can wait in a system queue while a device is offline. The app uses a random device identifier to coordinate scoring and saves your preferences on each device. Language, appearance and accessibility preferences sync between the paired devices.",
     "retention": "Rackets+ keeps match details, including dates, settings and score corrections, until you delete the match. Renaming a player changes the displayed name. The original name remains in the match history until deletion. Rackets+ doesn’t sell your data or track you across other companies’ apps and websites.",
     "siriHeading": "Siri and Shortcuts",
     "siriText": "Rackets+ makes active player names and numbers available to Siri and Shortcuts for suggestions and scoring. Scoring requires device authentication. Use nicknames if you prefer. You can manage Siri suggestions in system settings and remove saved shortcuts in Shortcuts. Apple processes voice requests according to your system settings and its privacy policy.",
@@ -76,7 +84,7 @@
     "tipsHeading": "Optional tips",
     "tipsText": "Apple processes tips through the App Store. Rackets+ checks the product and transaction on your device. The app does not receive your payment card details. Deleting a match does not delete Apple’s purchase records.",
     "deletionHeading": "Deletion and backups",
-    "deletionText": "Delete a match from the match list to clear its names, scores and events locally. Settings shows when confirmation from a paired device is pending. Open both apps and retry sync to finish deletion. An offline copy can remain until the devices reconnect. The app keeps the match ID, deletion time and confirmation status to prevent old updates from restoring it.",
+    "deletionText": "Delete a match from the match list to clear its names, scores and events locally. The Watch icon on the Rackets+ home screen opens a panel that shows when confirmation from a paired device is pending. Open both apps and retry sync to finish deletion. An offline copy can remain until the devices reconnect. The app keeps the match ID, deletion time and confirmation status to prevent old updates from restoring it.",
     "copies": "System backups may contain earlier copies. Deleting a match does not erase existing backups or saved shortcuts. Restoring an older backup may restore older data.",
     "contactHeading": "Contact",
     "email": "For privacy questions, email {email}. Please leave player names and match details out of support requests."
