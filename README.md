@@ -14,7 +14,7 @@ Rackets+ is available in English, French, Japanese, Korean, Spanish, Simplified 
 
 ## Website development
 
-This repository contains the Rackets+ website, including the app tour, support guide, and privacy policy in all seven languages.
+This repository contains the Rackets+ website, including the app tour, rulebook, support guide, and privacy policy in all seven languages.
 
 Edit the source files, then rebuild with Python 3.9 or newer. No packages are required.
 

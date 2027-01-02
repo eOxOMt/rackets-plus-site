@@ -3,6 +3,123 @@
   "language": "Language",
   "support": "Support",
   "privacy": "Privacy",
+  "rulebook": "Rulebook",
+  "rulebookPage": {
+    "title": "Rulebook",
+    "singles": "Singles",
+    "doubles": "Doubles",
+    "sideOut": "Side-out",
+    "rally": "Rally",
+    "intro": "Choose a sport below to see how to set up a match and play your first points.",
+    "tennis": "Tennis",
+    "tennisScore": [
+      "In <strong>One set</strong>, whoever wins the set wins the match. In <strong>Best of three sets</strong>, the first to win two sets wins.",
+      "Points in a game go 0 (love), 15, 30, 40, then game. If both sides reach 40, it’s called deuce.",
+      "Win six games with a lead of two to win a set. At 6–6, play a tiebreak instead."
+    ],
+    "tennisSingles": [
+      "Take turns serving. Serve for the whole game, even if you lose a point."
+    ],
+    "tennisDoubles": [
+      "If A and B play C and D, one possible order is A → C → B → D. Each serves a whole game. Rackets+ keeps the order across sets.",
+      "Decide who receives on the right and left. Keep those roles for the set."
+    ],
+    "pickleball": "Pickleball",
+    "pickleballScore": [
+      "Play one game to 11, 15 or 21. Lead by two to win. At 10–10 in a game to 11, 12–10 wins but 11–10 doesn’t.",
+      "Serve diagonally past the kitchen (the area next to the net).",
+      "Let the serve bounce before returning it. The serving team must also let the return bounce."
+    ],
+    "pickleballSingles": [
+      "Serve from the right when your score is even (0, 2, 4) and the left when it’s odd (1, 3, 5).",
+      "Win on serve and switch sides to serve again. Lose and your opponent serves using their own score."
+    ],
+    "pickleballDoubles": [
+      "Say your score, their score, then the server number. Start at <strong>0–0–2</strong>. The opening team gets just one server, starting on the right.",
+      "After that, each team starts with the player on the right as server 1.",
+      "Win on serve and swap places with your partner. Keep serving. The other team stays put.",
+      "If server 1 loses, server 2 serves from where they are. If server 2 loses, the other team serves."
+    ],
+    "pickleballSideOut": [
+      "Only the serving side can score. Win as a receiver and you stop that server without earning a point."
+    ],
+    "pickleballRally": [
+      "Win any rally to score a point, even the last one. Say the serving side’s score first, then the other score."
+    ],
+    "pickleballRallyDoubles": [
+      "Each team gets one server per turn. Say only the two scores.",
+      "Win on serve and swap places with your partner. You serve again.",
+      "Win while receiving and your team scores, swaps places and serves from the right.",
+      "Check your position. If you started on the right, you belong there when your team’s score is even."
+    ],
+    "tableTennis": "Table tennis",
+    "tableTennisScore": [
+      "<strong>Best of three, five or seven</strong> means you need to win two, three or four games.",
+      "Each rally earns a point. Reach 11 and lead by two. At 10–10, keep playing until someone leads by two.",
+      "Each player serves twice in a row. From 10–10, switch servers every point.",
+      "Change ends after each game. In the last possible game, also change ends when either side reaches five."
+    ],
+    "tableTennisSingles": [
+      "Serve from behind the end line. Bounce the ball on your side first, then anywhere on the other side."
+    ],
+    "tableTennisDoubles": [
+      "<strong>First receiver</strong> — Choose who returns the opening serve. Serve from your right half to their right half.",
+      "Take turns hitting with your partner. If A serves to C, the hits go A → C → B → D, then repeat.",
+      "When the serve changes, the receiver serves to the previous server’s partner. After A serves to C, C serves to B.",
+      "At five in the deciding game, change ends. The receiving pair also swaps who receives next."
+    ],
+    "badminton": "Badminton",
+    "badmintonScore": [
+      "Win two games to win the match. Each rally earns a point and the winner serves next.",
+      "Choose 15 or 21. Normally you need a two-point lead to win.",
+      "A cap is the highest possible score. For 15, the cap is 21. For 21, it’s 30. At 29–29, the next point wins."
+    ],
+    "badmintonSingles": [
+      "Serve diagonally. Start on the right at zero. Use the right when your score is even and the left when it’s odd."
+    ],
+    "badmintonDoubles": [
+      "<strong>First receiver</strong> — Choose who returns the first serve. Both server and receiver start on their own right.",
+      "Win on serve and swap places with your partner. You serve again. The receivers stay put.",
+      "Win while receiving and stay where you are. Use your new team score. The right player serves if it’s even, the left if it’s odd."
+    ],
+    "squash": "Squash",
+    "squashScore": [
+      "<strong>Best of three</strong> means win two games. <strong>Best of five</strong> means win three.",
+      "Each rally earns a point. Play to 11.",
+      "When you get the serve, choose either service box. If you keep serving, alternate boxes.",
+      "A let means replay the rally. Serve from the same box. No one scores."
+    ],
+    "squashSingles": [
+      "Win the rally and serve next. At 10–10, play until someone leads by two."
+    ],
+    "squashDoubles": [
+      "<strong>Sudden death</strong> means that at 10–10, the next point wins.",
+      "Choose the first server for each team. When the serve changes teams, follow the same order, for example A → C → B → D for A/B against C/D.",
+      "On iPhone, pick each team’s right receiver. Face the front wall to tell right from left. The partner covers the left.",
+      "Once the serve is returned, either partner can hit the next ball for their team."
+    ],
+    "newMatch": "New match",
+    "match": "Match",
+    "noAd": "No-ad scoring",
+    "serve": "Serve",
+    "points": "Points to win",
+    "setup": [
+      "Pick singles (one against one) or doubles (two against two). Names are optional.",
+      "Choose who serves first. The receiver is the player who returns the serve.",
+      "On iPhone, choose which device can keep score without a connection.",
+      "A rally is the play from a serve until one side wins the exchange."
+    ],
+    "noAdRules": [
+      "<strong>Off</strong> — Win two points in a row from 40–40. The first gives you advantage. Lose the next and you’re back at 40–40.",
+      "<strong>On</strong> — At 40–40, the next point wins the game. The receiving side usually chooses which side to receive on.",
+      "This setting only changes regular games. In a tiebreak, reach seven points and lead by two."
+    ],
+    "tennisServe": [
+      "Start each game on the right. Serve diagonally into the opposite service box. Switch left and right after each point.",
+      "Change ends after games 1, 3, 5 and so on.",
+      "In a tiebreak, the first server serves one point. Then each server takes two points in turn. Change ends every six points."
+    ]
+  },
   "indexPage": {
     "title": "Five sports. One scoreboard.",
     "explore": "Explore the app",

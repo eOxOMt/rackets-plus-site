@@ -16,11 +16,11 @@ nav { background: var(--mint) }
 .brand img { border-radius: 23% }
 nav a, footer a { text-decoration: none }
 a[href]:hover { text-decoration: underline }
-details { position: relative; z-index: 3 }
-summary { cursor: pointer; padding: 6px 12px; border: 1px solid; border-radius: 6px }
-details div { position: absolute; right: 0; top: 110%; background: white; padding: 8px; box-shadow: 0 8px 28px #25272622 }
-details a { display: block; padding: 8px 16px; white-space: nowrap }
-details a:hover { background: var(--mint) }
+nav details { position: relative; z-index: 3 }
+nav summary { cursor: pointer; padding: 6px 12px; border: 1px solid; border-radius: 6px }
+nav details div { position: absolute; right: 0; top: 110%; background: white; padding: 8px; box-shadow: 0 8px 28px #25272622 }
+nav details a { display: block; padding: 8px 16px; white-space: nowrap }
+nav details a:hover { background: var(--mint) }
 article { max-width: min(90%, 740px); margin: 4rem auto; overflow-wrap: anywhere }
 article h1 { font-size: clamp(2.75rem, 6vw, 4.5rem) }
 article h2 { font-size: 1.5rem; margin-top: 1.8em; letter-spacing: -.03em }
@@ -99,7 +99,7 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
   nav, footer { padding-block: 12px; font-size: .85rem; gap: 10px }
   .brand { font-size: 1rem; gap: 5px }
   .brand img { width: 28px; height: 28px }
-  summary { padding: 4px 7px }
+  nav summary { padding: 4px 7px }
   .steps { padding-block: 8px max(12px, env(safe-area-inset-bottom)) }
   .steps [aria-current=true]::before { width: 18px }
 }
@@ -128,9 +128,9 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
   .tour > section:first-child .sports { margin-block: var(--space); gap: 10px 16px }
 }
 @media (max-width: 470px) {
-  nav { gap: 8px; font-size: .78rem; flex-wrap: nowrap }
+  nav { gap: 8px; font-size: .78rem; flex-wrap: wrap }
   .brand img { display: none }
-  nav a, summary { white-space: nowrap }
+  nav a, nav summary { white-space: nowrap }
 }
 @media (max-height: 550px) and (orientation: landscape) {
   nav { padding-block: 6px }
@@ -149,4 +149,24 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
   .intro p { margin-top: 8px }
   .tour > section:first-child .devices { --width: 15.5svh }
   .steps { padding-block: 4px max(6px, env(safe-area-inset-bottom)) }
+}
+
+.rules details { background: white; border-radius: 16px; margin: 14px 0; overflow: hidden }
+.rules summary { cursor: pointer; font-size: 1.3rem; font-weight: 750; padding: 18px 24px; background: var(--mint) }
+.rules summary:hover, .rules details[open] summary { background: var(--lime) }
+.rules summary:focus-visible { outline-offset: -4px }
+.rules ul { margin: 12px 0 24px; padding-left: 1.25em }
+.rules li { padding-left: .2em; margin-block: .5em }
+.rules li::marker { color: #377032 }
+.rules details ul { margin-inline: 24px }
+.rules > h2 { margin-left: 0 }
+.rules details h2 { line-height: 1.25 }
+.rules h2, .rules h3 { margin: 18px 24px 0; font-size: 1.15rem }
+.rules h3 { font-size: 1rem; background: var(--lavender); padding: 3px 10px; border-radius: 6px; width: fit-content }
+@media (max-width: 600px) {
+  nav { flex-wrap: wrap }
+  nav details { order: -1 }
+  nav .brand { order: -2; flex-basis: 50% }
+  nav > a:not(.brand) { flex: auto; text-align: center }
+  .rules { margin-block: 2rem }
 }

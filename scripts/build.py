@@ -51,7 +51,7 @@ def render(lang, page, locales):
 
     return template("base").substitute(
         locale, lang=lang, prefix=prefix, title=values["title"],
-        version=5 if home else 3, links="\n".join(links),
+        version=7, links="\n".join(links),
         scripts=template("scripts").substitute(prefix=prefix) if home else "",
         content=content,
     ) + "\n"
@@ -68,7 +68,7 @@ def main():
 
     pages = {}
     for lang in locales:
-        for page in ("index", "support", "privacy"):
+        for page in ("index", "rulebook", "support", "privacy"):
             path = folder(lang) / f"{page}.html"
             try:
                 pages[path] = render(lang, page, locales)
@@ -95,6 +95,12 @@ def main():
 def translate_fields(fields):
     for key, value in fields.items():
         if isinstance(value, dict):
+            continue
+        if isinstance(value, list) and value:
+            if not all(isinstance(item, str) and item.strip() for item in value):
+                raise SystemExit(f"Invalid list translation for {key}")
+            items = "\n".join(f"<li>{translate(item)}</li>" for item in value)
+            fields[key] = f"<ul>\n{items}\n</ul>"
             continue
         if not isinstance(value, str) or not value.strip():
             raise SystemExit(f"Empty or invalid translation for {key}")

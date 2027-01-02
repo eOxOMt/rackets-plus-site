@@ -3,6 +3,135 @@
   "language": "Langue",
   "support": "Assistance",
   "privacy": "Confidentialité",
+  "rulebook": "Règles",
+  "rulebookPage": {
+    "title": "Règles",
+    "singles": "Simple",
+    "doubles": "Double",
+    "sideOut": "Au service",
+    "rally": "Chaque échange",
+    "intro": "Choisissez un sport pour savoir qui sert et quand changer de côté.",
+    "tennis": "Tennis",
+    "tennisScore": [
+      "Jouez une seule manche ou gagnez deux manches sur trois.",
+      "Les points passent de 0 à 15, 30, 40 puis jeu. À 40 partout, regardez le réglage suivant.",
+      "Gagnez six jeux avec deux jeux d’avance. À 6–6, jouez un jeu décisif à sept points avec deux points d’écart."
+    ],
+    "tennisSingles": [
+      "Chaque joueur sert un jeu entier à tour de rôle."
+    ],
+    "tennisDoubles": [
+      "A/B contre C/D servent par jeu dans l’ordre A → C → B → D.",
+      "Gardez le même côté en réception pendant la manche.",
+      "L’app garde le même ordre de service entre les manches."
+    ],
+    "pickleball": "Pickleball",
+    "pickleballScore": [
+      "Une manche à 11, 15 ou 21 avec deux points d’écart.",
+      "Servez en diagonale au-delà de la zone de non-volée.",
+      "Laissez rebondir le service et le retour."
+    ],
+    "pickleballSingles": [
+      "Servez à droite si votre score est pair, à gauche sinon.",
+      "Si vous marquez, changez de côté et continuez.",
+      "Si vous perdez, l’adversaire sert."
+    ],
+    "pickleballDoubles": [
+      "À 0–0–2, seul le joueur de droite sert.",
+      "À 0–0–2, les deux premiers chiffres sont les scores et le dernier indique le deuxième serveur.",
+      "Si vous marquez au service, échangez vos places et continuez à servir.",
+      "Ensuite, commencez à droite.",
+      "Si le premier serveur perd, son partenaire sert de son côté.",
+      "Si le second perd, les adversaires servent.",
+      "Seule la paire qui marque permute."
+    ],
+    "pickleballSideOut": [
+      "Seul le camp au service marque."
+    ],
+    "pickleballRally": [
+      "Même la balle de match compte.",
+      "Annoncez uniquement les deux scores."
+    ],
+    "pickleballRallyDoubles": [
+      "Un serveur par tour.",
+      "Si vous perdez le service, les adversaires marquent, permutent et servent à droite.",
+      "Si vous gagnez au service, permutez et le même joueur sert.",
+      "Le joueur initialement à droite y revient à score pair."
+    ],
+    "tableTennis": "Tennis de table",
+    "tableTennisScore": [
+      "Au meilleur des trois, cinq ou sept manches, gagnez deux, trois ou quatre manches.",
+      "Chaque échange compte.",
+      "À 11 avec deux points d’écart.",
+      "Changez de serveur tous les deux points puis à chaque point dès 10–10.",
+      "Changez de camp après chaque manche et à cinq dans la manche décisive."
+    ],
+    "tableTennisSingles": [
+      "Servez derrière la ligne de fond vers le côté de votre choix."
+    ],
+    "tableTennisDoubles": [
+      "<strong>Premier relanceur</strong> — Choisissez qui renvoie le premier service.",
+      "Servez de droite à droite et frappez à tour de rôle.",
+      "Le relanceur sert ensuite au partenaire du serveur précédent.",
+      "À cinq dans la manche décisive, changez de camp et inversez l’ordre de réception."
+    ],
+    "badminton": "Badminton",
+    "badmintonScore": [
+      "Gagnez deux manches pour remporter le match. Au plafond, un point d’avance suffit.",
+      "Deux manches gagnantes.",
+      "Chaque échange compte.",
+      "À 15 (plafond 21) ou 21 (plafond 30) avec deux points d’écart.",
+      "Atteindre le plafond suffit."
+    ],
+    "badmintonSingles": [
+      "Le gagnant sert en diagonale à droite si son score est pair, à gauche sinon."
+    ],
+    "badmintonDoubles": [
+      "<strong>Premier relanceur</strong> — Choisissez qui renvoie le premier service. Les deux joueurs commencent à leur droite.",
+      "Si vous marquez au service, permutez et le même joueur sert.",
+      "En réception, marquez sans permuter.",
+      "Selon le nouveau score, le joueur de droite sert à score pair, celui de gauche à score impair."
+    ],
+    "squash": "Squash",
+    "squashScore": [
+      "Gagnez deux manches sur trois ou trois sur cinq.",
+      "Deux ou trois manches gagnantes.",
+      "Chaque échange compte.",
+      "À 11.",
+      "Choisissez un carré en prenant le service puis alternez après chaque point gagné au service.",
+      "Rejouez un let du même carré."
+    ],
+    "squashSingles": [
+      "Le gagnant sert.",
+      "À 10–10, prenez deux points d’avance."
+    ],
+    "squashDoubles": [
+      "Choisissez le premier serveur de chaque équipe. Sur iPhone, faites face au mur avant pour choisir qui reçoit à droite dans chaque équipe.",
+      "À 10–10, le prochain point décide.",
+      "À chaque changement de service, suivez A → C → B → D (A/B contre C/D).",
+      "Après le retour, chaque partenaire peut frapper."
+    ],
+    "newMatch": "Nouveau match",
+    "match": "Match",
+    "noAd": "Point décisif",
+    "serve": "Service",
+    "points": "Points pour gagner",
+    "setup": [
+      "Choisissez le simple (un contre un) ou le double (deux contre deux). Les noms sont facultatifs.",
+      "Choisissez qui sert en premier. Le relanceur renvoie le service.",
+      "Sur iPhone, choisissez l’appareil qui compte les points hors ligne."
+    ],
+    "noAdRules": [
+      "<strong>Désactivé</strong> — À 40 partout, gagnez deux points de suite. Le premier donne l’avantage. Si vous perdez le suivant, retour à égalité.",
+      "<strong>Activé</strong> — À 40 partout, le point suivant donne le jeu. En général, le relanceur choisit le côté.",
+      "Ce réglage ne change pas le jeu décisif."
+    ],
+    "tennisServe": [
+      "Servez en diagonale à droite puis alternez à chaque point.",
+      "Changez de terrain après les jeux impairs.",
+      "Au jeu décisif, le premier sert un point, puis chacun sert deux points. Changez de terrain tous les six points."
+    ]
+  },
   "indexPage": {
     "title": "Cinq sports. Un seul tableau de score.",
     "explore": "Découvrir l’application",
