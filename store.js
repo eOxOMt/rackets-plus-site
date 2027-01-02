@@ -1,4 +1,3 @@
-// Set this to the published Rackets+ product URL at launch.
 const appStoreURL = "";
 if (appStoreURL) {
   const button = document.querySelector(".store");

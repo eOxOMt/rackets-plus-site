@@ -1,4 +1,3 @@
-# Publish at https://eoxomt.github.io/robots.txt, above the project directory.
 User-agent: GPTBot
 User-agent: OAI-SearchBot
 User-agent: Google-Extended
