@@ -2,8 +2,6 @@
 
 Rackets+ is a free scorekeeping app for iPhone and Apple Watch. It supports **tennis, pickleball, table tennis, badminton, and squash**. You can keep score without an internet connection or an account.
 
-<img src="screens/setup.webp" width="190" alt="Setting up a match on iPhone"> <img src="screens/score.webp" width="190" alt="Tennis score of 30–15 on iPhone"> <img src="screens/watch.webp" width="150" alt="Keeping score on Apple Watch">
-
 ## How it works
 
 1. **Set up a match.** Pick a sport, choose singles or doubles, and select which device will keep score if you go offline.
