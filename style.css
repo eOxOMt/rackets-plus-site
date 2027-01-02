@@ -9,8 +9,8 @@
 * { box-sizing: border-box }
 body { margin: 0; font: 1.1rem/1.55 system-ui, sans-serif; background: var(--canvas); color: var(--ink) }
 a { color: inherit; text-underline-offset: 4px }
-nav, footer, .brand { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
-nav, footer { padding: 19px var(--gutter); font-size: 1rem; font-weight: 650; flex-wrap: wrap }
+nav, .brand { display: flex; align-items: center; gap: clamp(12px, 3vw, 36px) }
+nav { padding: 19px var(--gutter); font-size: 1rem; font-weight: 650; flex-wrap: wrap }
 nav { background: var(--mint) }
 .nav-links { display: flex; gap: inherit; align-items: center }
 .brand { margin-right: auto; gap: 10px; font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em }
@@ -25,8 +25,18 @@ nav details a:hover { background: var(--mint) }
 article { max-width: min(90%, 740px); margin: 4rem auto; overflow-wrap: anywhere }
 article h1 { font-size: clamp(2.75rem, 6vw, 4.5rem) }
 article h2 { font-size: 1.5rem; margin-top: 1.8em; letter-spacing: -.03em }
-footer { background: var(--lavender); margin-top: 40px }
-footer span { margin-right: auto; font-weight: 850 }
+footer {
+  display: grid;
+  grid-template-columns: 1fr 44px 1fr;
+  align-items: center;
+  background: var(--lavender);
+  margin-top: 40px;
+  padding: 10px var(--gutter);
+  font-size: clamp(.75rem, 3vw, .9rem);
+}
+footer a { grid-column: 2; display: grid; place-items: center; height: 44px; color: #524a76 }
+footer a:is(:hover, :focus-visible) { color: var(--ink) }
+footer span { text-align: right }
 [hidden] { display: none !important }
 .home {
   min-height: 100vh;
@@ -97,7 +107,7 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
 .steps [aria-current=true]::before { width: 22px; background: var(--ink) }
 .steps button:hover::before { background: var(--ink) }
 @media (max-width: 760px) {
-  nav, footer { padding-block: 12px; font-size: .85rem; gap: 10px }
+  nav { padding-block: 12px; font-size: .85rem; gap: 10px }
   .brand { font-size: 1rem; gap: 5px }
   .brand img { width: 28px; height: 28px }
   nav summary { padding: 4px 7px }
