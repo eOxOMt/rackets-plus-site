@@ -51,7 +51,7 @@ def render(lang, page, locales):
 
     return template("base").substitute(
         locale, lang=lang, prefix=prefix, title=values["title"],
-        version=10, links="\n".join(links),
+        version=11, links="\n".join(links),
         scripts=template("scripts").substitute(prefix=prefix) if home else "",
         content=content,
     ) + "\n"
@@ -78,8 +78,6 @@ def main():
     for path, html in pages.items():
         for link in re.findall(r'(?:href|src)="([^"]+)"', html):
             if link.startswith(("mailto:", "https://")):
-                continue
-            if link.startswith("#") and f'id="{link[1:]}"' in html:
                 continue
             target = (path.parent / link.split("?")[0]).resolve()
             if target not in pages and (target.suffix == ".html" or not target.is_file()):

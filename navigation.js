@@ -1,15 +1,15 @@
-const navigation = document.querySelector("nav");
-const menu = navigation.querySelector("dialog");
-const toggle = navigation.querySelector(".menu-toggle");
-const links = navigation.querySelector(".nav-links");
-const languages = navigation.querySelector("details");
-const mobile = matchMedia("(max-width: 600px)");
+const siteNav = document.querySelector("nav");
+const menu = siteNav.querySelector("dialog");
+const toggle = siteNav.querySelector(".menu-toggle");
+const links = siteNav.querySelector(".nav-links");
+const languages = siteNav.querySelector("details");
+const mobile = matchMedia("(max-width: 760px)");
 
 function layoutNavigation() {
   menu.close();
   toggle.hidden = !mobile.matches;
   if (mobile.matches) menu.append(links);
-  else navigation.insertBefore(links, languages);
+  else siteNav.insertBefore(links, languages);
 }
 
 toggle.addEventListener("click", () => {

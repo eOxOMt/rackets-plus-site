@@ -15,7 +15,7 @@ nav { background: var(--mint) }
 .nav-links { display: flex; gap: inherit; align-items: center }
 .brand { margin-right: auto; gap: 10px; font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em }
 .brand img { border-radius: 23% }
-nav a, footer a { text-decoration: none }
+nav a { text-decoration: none }
 a[href]:hover { text-decoration: underline }
 nav details { position: relative; z-index: 3 }
 nav summary { cursor: pointer; padding: 6px 12px; border: 1px solid; border-radius: 6px }
@@ -26,8 +26,6 @@ article { max-width: min(90%, 740px); margin: 4rem auto; overflow-wrap: anywhere
 article h1 { font-size: clamp(2.75rem, 6vw, 4.5rem) }
 article h2 { font-size: 1.5rem; margin-top: 1.8em; letter-spacing: -.03em }
 footer { background: var(--lavender); margin-top: 40px }
-footer a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--canvas) }
-footer a:hover { background: var(--lime) }
 footer span { margin-right: auto; font-weight: 850 }
 [hidden] { display: none !important }
 .home {
@@ -103,6 +101,7 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
   .brand { font-size: 1rem; gap: 5px }
   .brand img { width: 28px; height: 28px }
   nav summary { padding: 4px 7px }
+  nav .menu-toggle { margin-right: -8px }
   .steps { padding-block: 8px max(12px, env(safe-area-inset-bottom)) }
   .steps [aria-current=true]::before { width: 18px }
 }
@@ -168,7 +167,6 @@ button { cursor: pointer; border: 0; background: transparent; padding: 0; color:
 .rules h3 { font-size: 1rem; background: var(--lavender); padding: 3px 10px; border-radius: 6px; width: fit-content }
 @media (max-width: 600px) {
   nav { padding-block: 6px }
-  nav .menu-toggle { margin-right: -8px }
   .rules { margin-block: 2rem }
 }
 
